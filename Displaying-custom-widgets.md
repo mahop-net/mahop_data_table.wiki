@@ -1,4 +1,4 @@
-To add a cloumn displaying a custom widget you can just use the buildDisplay() callback of the MhItemsViewColumnDef class. e.g.:
+To add a column displaying a custom widget you can just use the buildDisplay() callback of the MhItemsViewColumnDef class. e.g.:
 
 ```
 columnDefs.add(MhItemsViewColumnDef<ExampleItem>(
@@ -15,3 +15,5 @@ columnDefs.add(MhItemsViewColumnDef<ExampleItem>(
 ```
 
 You get the buildContext, the model or viewModel of the row, and displayInfo [MhItemsViewDisplayInfo] which is holding some infos like height, width and some more infos about the current position and state of the row and cell.
+
+Here you are completely free to display your custom widget. Keep in mind, that your function should work really quick because it is called very often if the users scrolls through your data.
