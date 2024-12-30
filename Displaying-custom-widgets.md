@@ -18,4 +18,4 @@ You get the buildContext, the model or viewModel of the row, and displayInfo [Mh
 
 Here you are completely free to display your custom widget. 
 
-**Keep in mind, that your function should work really quick because it is called very often if the users scrolls through your data.**
+### **Keep in mind, that your function should work really quick because it is called very often if the users scrolls through your data.**
