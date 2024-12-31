@@ -8,5 +8,5 @@ For more infos look at https://flutter.mahop.net
 
 
 # Warnings
-**BEFORE** workign with MhItemsView you **SHOULD** read at least this chapter of the documentation carefully!
+**BEFORE** working with MhItemsView you **SHOULD** read at least this chapter of the documentation carefully!
 https://github.com/mahop-net/mahop_data_table/wiki/Problem-with-Generics-in-Dart
