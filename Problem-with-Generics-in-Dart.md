@@ -7,4 +7,23 @@ So if you get an error like this during runtime you have to check your generic d
 
 Most of the time the error comes, if you forget to define the generic type in this situations:
 
+WRONG
+```
+List<MhItemsViewColumnDef> columnDefs = [];
+```
+
+CORRECT
+```
+List<MhItemsViewColumnDef<ExampleItem>> columnDefs = [];
+```
+
+WRONG
+```
+List<MhItemsViewColumnDef> columnDefs = [];
+```
+
+CORRECT
+```
+List<MhItemsViewColumnDef<ExampleItem>> columnDefs = [];
+```
 
