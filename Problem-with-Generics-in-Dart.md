@@ -7,6 +7,7 @@ So if you get an error like this during runtime you have to check your generic d
 
 Most of the time the error comes, if you forget to define the generic type in this situations:
 
+***
 
 WRONG
 ```
@@ -18,6 +19,9 @@ CORRECT
 List<MhItemsViewColumnDef<ExampleItem>> columnDefs = [];
 ```
 
+***
+
+
 WRONG
 ```
 columnDefs.add(MhItemsViewColumnDef(....));
@@ -28,6 +32,9 @@ CORRECT
 columnDefs.add(MhItemsViewColumnDef<ExampleItem>(...));
 ```
 
+***
+
+
 WRONG
 ```
 MhItemsViewSettings<ExampleItem> settings = MhItemsViewSettings(...);
@@ -37,5 +44,8 @@ CORRECT
 ```
 MhItemsViewSettings<ExampleItem> settings = MhItemsViewSettings<ExampleItem>(...);
 ```
+
+***
+
 
 And so on...
