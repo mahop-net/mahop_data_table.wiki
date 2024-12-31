@@ -1,4 +1,4 @@
-Be aware: In dart some situations are NOT detected during compile time but throw a "type mismatch error" during runtime. This also happens in MhItemsView if you forget or mix types of generics. Background infos you can find here:
+Be aware: In dart some situations are NOT detected during compile time but throw a '...' is not a subtype of type '...' ("type mismatch error") during runtime. This also happens in MhItemsView if you forget or mix types of generics. Background infos you can find here:
 - https://github.com/dart-lang/language/issues/524
 - https://github.com/dart-lang/language/issues/3385
 
