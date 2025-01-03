@@ -40,8 +40,8 @@ Here is the filter code used in the demo app. A TextField placed above the MhIte
 
 You can use the following functions to create a complex filter:
 
-- addFilter()
-- addFilterDef()
+- addFilter(bool Function(T item) displayItem)
+- addFilterDef(MhItemsViewFilterDef<T> filterDef)
 - refreshFilter()
 - clearFilter()
 
