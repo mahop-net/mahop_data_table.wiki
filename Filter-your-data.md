@@ -2,7 +2,7 @@
 
 MhItemsView provides a function called setFilter. Her you can provide a callback function wich ist called for each item and should return true, if the item should be displayed and false if the item should NOT be displayed.
 
-Here is the filter code used in the demo app. A TextField placed above the MhItems View.
+Here is the filter code used in the demo app. A TextField placed above the MhItemsView.
 
 ```
                 child: TextField(
@@ -35,6 +35,8 @@ Here is the filter code used in the demo app. A TextField placed above the MhIte
                 ),
 
 ```
+
+Here the value entered by the user is split by spaces. And if all 'words' are found in some selected values of the item the item is displayed. In this way the user can search for example for the first an last name with the search value 'Max Sampleman' even if the first and last name are stored in different properties.
 
 ## Complex way
 
